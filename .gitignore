@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.pyd
+*.so
+
+# Cython generated
+hash_c.c
+
+# Compiled binaries (build from source)
+*.dll
+randomx-src/
+
+# Runtime
+blockchain.json
+*.log
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "Cython>=3.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pre1600"
+version = "0.1.0"
+description = "PRE-1600 sponge-hash blockchain — PoW mining, wallets, P2P"
+requires-python = ">=3.10"
+dependencies = [
+    "cryptography>=43.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "Cython>=3.0"]
+
+[project.scripts]
+pre1600 = "pre1600.cli:main"
+xmr-mine = "pre1600.xmr.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
